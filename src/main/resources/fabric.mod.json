@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "pathcreator",
+  "version": "${version}",
+  "name": "PathCreator",
+  "description": "Lays natural-looking paths: click points, shape curves, pick a style, build.",
+  "icon": "assets/pathcreator/textures/item/path_wand.png",
+  "environment": "*",
+  "entrypoints": { "main": ["dev.kdj.pathcreator.PathCreator"] },
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
